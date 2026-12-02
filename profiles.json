@@ -1373,7 +1373,9 @@
     "slogan": "跟着步骤，完成研究任务",
     "publicColumns": [
       "功能教程",
-      "任务演示"
+      "任务演示",
+      "方法图解",
+      "产品动态"
     ],
     "layout": "articles",
     "services": {
@@ -1393,6 +1395,20 @@
         "id": "section-demos",
         "label": "任务演示",
         "href": "/archive/demos/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-methods",
+        "label": "方法图解",
+        "href": "/archive/methods/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-updates",
+        "label": "产品动态",
+        "href": "/archive/updates/",
         "view": "section",
         "group": "section"
       },
@@ -1436,6 +1452,21 @@
           "article",
           "note"
         ]
+      },
+      {
+        "id": "methods",
+        "name": "方法图解",
+        "defaultMode": "documentation",
+        "workTypes": [
+          "article",
+          "note"
+        ]
+      },
+      {
+        "id": "updates",
+        "name": "产品动态",
+        "defaultMode": "documentation",
+        "articleCards": true
       }
     ]
   }

@@ -19,6 +19,20 @@
         "column-2"
       ],
       "legacy": false
+    },
+    {
+      "id": "methods",
+      "name": "方法图解",
+      "description": "用 Scholay 科研助手一步步演示统计和研究方法，讲清方法本身，并教读者核对结果。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "updates",
+      "name": "产品动态",
+      "description": "Scholay 新功能、特色功能、会员与活动的介绍。",
+      "includes": [],
+      "legacy": false
     }
   ],
   "hubs": [],
