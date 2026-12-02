@@ -8,7 +8,9 @@
       "author": "Scholay Help Center",
       "sections": {
         "tutorials": "Feature guides",
-        "demos": "Task walkthroughs"
+        "demos": "Task walkthroughs",
+        "methods": "Methods illustrated",
+        "updates": "Product news"
       }
     }
   }
