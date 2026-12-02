@@ -1425,12 +1425,17 @@
       {
         "id": "tutorials",
         "name": "功能教程",
-        "defaultMode": "documentation"
+        "defaultMode": "documentation",
+        "articleCards": true
       },
       {
         "id": "demos",
         "name": "任务演示",
-        "defaultMode": "documentation"
+        "defaultMode": "documentation",
+        "workTypes": [
+          "article",
+          "note"
+        ]
       }
     ]
   }
