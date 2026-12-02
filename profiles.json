@@ -1342,5 +1342,96 @@
         "group": "entrance"
       }
     ]
+  },
+  {
+    "id": "scholay-help",
+    "spaceId": "scholay-help",
+    "name": "Scholay 帮助中心",
+    "domain": "Scholay 使用指南",
+    "origin": "https://help.scholay.com",
+    "description": "Scholay 的功能操作指南和研究任务演示。",
+    "accent": "#28624d",
+    "homeMode": "engine",
+    "columns": [
+      "功能教程",
+      "任务演示",
+      "参考资料",
+      "活动日程",
+      "版本记录"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "参考资料"
+    ],
+    "version": 1,
+    "author": "Scholay 帮助中心",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "docs",
+    "slogan": "跟着步骤，完成研究任务",
+    "publicColumns": [
+      "功能教程",
+      "任务演示"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-tutorials",
+        "label": "功能教程",
+        "href": "/archive/tutorials/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-demos",
+        "label": "任务演示",
+        "href": "/archive/demos/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "tutorials",
+        "name": "功能教程",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "demos",
+        "name": "任务演示",
+        "defaultMode": "documentation"
+      }
+    ]
   }
 ]

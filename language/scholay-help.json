@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "siteId": "scholay-help",
+  "locales": {
+    "en": {
+      "name": "Scholay Help Center",
+      "slogan": "Step-by-step guides for research tasks",
+      "author": "Scholay Help Center",
+      "sections": {
+        "tutorials": "Feature guides",
+        "demos": "Task walkthroughs"
+      }
+    }
+  }
+}
