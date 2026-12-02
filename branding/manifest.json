@@ -102,5 +102,16 @@
       "apple": "study-bw-v8-180.png"
     },
     "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+  },
+  "scholay-help": {
+    "file": "academic.png",
+    "label": "Scholay 帮助中心",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "scholay-help.ico",
+      "png32": "scholay-help-32.png",
+      "apple": "scholay-help-180.png"
+    },
+    "source": "Scholay brand mark from academic.png"
   }
 }

@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "siteId": "scholay-help",
+  "sections": [
+    {
+      "id": "tutorials",
+      "name": "功能教程",
+      "description": "按功能查找入口、操作步骤和可核对的结果。",
+      "includes": [
+        "column-1"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "demos",
+      "name": "任务演示",
+      "description": "跟随一份公开示例材料，完成一个具体的研究任务。",
+      "includes": [
+        "column-2"
+      ],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}
