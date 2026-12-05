@@ -7,6 +7,10 @@
       "slogan": "Step-by-step guides for research tasks",
       "author": "Scholay Help Center",
       "sections": {
+        "account": "Account & membership",
+        "library": "Search & library",
+        "writing": "Writing & submission",
+        "assistant": "Assistant & figures",
         "tutorials": "Feature guides",
         "demos": "Task walkthroughs",
         "methods": "Methods illustrated",

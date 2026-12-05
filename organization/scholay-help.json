@@ -3,12 +3,31 @@
   "siteId": "scholay-help",
   "sections": [
     {
-      "id": "tutorials",
-      "name": "功能教程",
-      "description": "按功能查找入口、操作步骤和可核对的结果。",
-      "includes": [
-        "column-1"
-      ],
+      "id": "account",
+      "name": "账户与会员",
+      "description": "登录、密码、会员与续费、发票、兑换码、邀请和 AI 额度。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "library",
+      "name": "文献检索与管理",
+      "description": "检索论文、导入 PDF、管理与分享文献库、设置引用格式、查全文。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "writing",
+      "name": "写作与投稿",
+      "description": "智能写作、期刊排版与投稿模板、参考文献、LaTeX 与 Word、模拟审稿。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "assistant",
+      "name": "科研助手与绘图",
+      "description": "科研助手的任务与结果、数据分析、科研绘图、流程图与海报。",
+      "includes": [],
       "legacy": false
     },
     {
@@ -33,6 +52,15 @@
       "description": "Scholay 新功能、特色功能、会员与活动的介绍。",
       "includes": [],
       "legacy": false
+    },
+    {
+      "id": "tutorials",
+      "name": "功能教程",
+      "description": "按功能查找入口、操作步骤和可核对的结果。",
+      "includes": [
+        "column-1"
+      ],
+      "legacy": true
     }
   ],
   "hubs": [],
