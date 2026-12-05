@@ -1372,7 +1372,10 @@
     "themeId": "docs",
     "slogan": "跟着步骤，完成研究任务",
     "publicColumns": [
-      "功能教程",
+      "账户与会员",
+      "文献检索与管理",
+      "写作与投稿",
+      "科研助手与绘图",
       "任务演示",
       "方法图解",
       "产品动态"
@@ -1385,9 +1388,30 @@
     },
     "navigation": [
       {
-        "id": "section-tutorials",
-        "label": "功能教程",
-        "href": "/archive/tutorials/",
+        "id": "section-account",
+        "label": "账户与会员",
+        "href": "/archive/account/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-library",
+        "label": "文献检索与管理",
+        "href": "/archive/library/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-writing",
+        "label": "写作与投稿",
+        "href": "/archive/writing/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-assistant",
+        "label": "科研助手与绘图",
+        "href": "/archive/assistant/",
         "view": "section",
         "group": "section"
       },
@@ -1439,8 +1463,26 @@
     ],
     "sections": [
       {
-        "id": "tutorials",
-        "name": "功能教程",
+        "id": "account",
+        "name": "账户与会员",
+        "defaultMode": "documentation",
+        "articleCards": true
+      },
+      {
+        "id": "library",
+        "name": "文献检索与管理",
+        "defaultMode": "documentation",
+        "articleCards": true
+      },
+      {
+        "id": "writing",
+        "name": "写作与投稿",
+        "defaultMode": "documentation",
+        "articleCards": true
+      },
+      {
+        "id": "assistant",
+        "name": "科研助手与绘图",
         "defaultMode": "documentation",
         "articleCards": true
       },
@@ -1467,6 +1509,13 @@
         "name": "产品动态",
         "defaultMode": "documentation",
         "articleCards": true
+      },
+      {
+        "id": "tutorials",
+        "name": "功能教程",
+        "defaultMode": "documentation",
+        "articleCards": true,
+        "writable": false
       }
     ]
   },
