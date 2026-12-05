@@ -157,5 +157,16 @@
       "apple": "scholay-univ-180.png"
     },
     "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+  },
+  "scholay-med": {
+    "file": "academic.png",
+    "label": "学者医学",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "scholay-med.ico",
+      "png32": "scholay-med-32.png",
+      "apple": "scholay-med-180.png"
+    },
+    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
   }
 }
