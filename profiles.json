@@ -1469,5 +1469,473 @@
         "articleCards": true
       }
     ]
+  },
+  {
+    "id": "sci-hub-email",
+    "spaceId": "sci-hub-email",
+    "name": "Sci-Hub Email",
+    "domain": "文献镜像入口",
+    "origin": "https://sci-hub.email",
+    "description": "Email 镜像的公开入口页：粘贴 DOI 或文章链接后，打开站上已有的镜像页面。",
+    "accent": "#2563eb",
+    "homeMode": "existing",
+    "columns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录",
+      "备用栏目"
+    ],
+    "yearCategories": [
+      "站务记录"
+    ],
+    "sourceCategories": [
+      "公开页面"
+    ],
+    "version": 1,
+    "author": "Sci-Hub Email",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "sci-hub-email",
+    "slogan": "Paste a DOI and open a mirror.",
+    "publicColumns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-portal",
+        "label": "镜像入口",
+        "href": "/archive/portal/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-guides",
+        "label": "使用说明",
+        "href": "/archive/guides/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-pages",
+        "label": "页面说明",
+        "href": "/archive/pages/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-notes",
+        "label": "站务记录",
+        "href": "/archive/notes/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "portal",
+        "name": "镜像入口",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "guides",
+        "name": "使用说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "pages",
+        "name": "页面说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "notes",
+        "name": "站务记录",
+        "defaultMode": "documentation"
+      }
+    ]
+  },
+  {
+    "id": "sci-hub-bond",
+    "spaceId": "sci-hub-bond",
+    "name": "Sci-Hub Bond",
+    "domain": "文献镜像入口",
+    "origin": "https://sci-hub.bond",
+    "description": "Bond 镜像的公开入口页：用同一套静态页面打开 DOI 或文章链接。",
+    "accent": "#7c3aed",
+    "homeMode": "existing",
+    "columns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录",
+      "备用栏目"
+    ],
+    "yearCategories": [
+      "站务记录"
+    ],
+    "sourceCategories": [
+      "公开页面"
+    ],
+    "version": 1,
+    "author": "Sci-Hub Bond",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "sci-hub-bond",
+    "slogan": "A fast mirror entry for a DOI or a link.",
+    "publicColumns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-portal",
+        "label": "镜像入口",
+        "href": "/archive/portal/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-guides",
+        "label": "使用说明",
+        "href": "/archive/guides/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-pages",
+        "label": "页面说明",
+        "href": "/archive/pages/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-notes",
+        "label": "站务记录",
+        "href": "/archive/notes/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "portal",
+        "name": "镜像入口",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "guides",
+        "name": "使用说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "pages",
+        "name": "页面说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "notes",
+        "name": "站务记录",
+        "defaultMode": "documentation"
+      }
+    ]
+  },
+  {
+    "id": "sci-hub-store",
+    "spaceId": "sci-hub-store",
+    "name": "Sci-Hub Store",
+    "domain": "文献镜像入口",
+    "origin": "https://sci-hub.store",
+    "description": "Store 镜像的公开入口页，页面上可以查看公开的近期阅读列表。",
+    "accent": "#c2410c",
+    "homeMode": "existing",
+    "columns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录",
+      "备用栏目"
+    ],
+    "yearCategories": [
+      "站务记录"
+    ],
+    "sourceCategories": [
+      "公开页面"
+    ],
+    "version": 1,
+    "author": "Sci-Hub Store",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "sci-hub-store",
+    "slogan": "Open a reference from the public mirror page.",
+    "publicColumns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-portal",
+        "label": "镜像入口",
+        "href": "/archive/portal/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-guides",
+        "label": "使用说明",
+        "href": "/archive/guides/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-pages",
+        "label": "页面说明",
+        "href": "/archive/pages/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-notes",
+        "label": "站务记录",
+        "href": "/archive/notes/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "portal",
+        "name": "镜像入口",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "guides",
+        "name": "使用说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "pages",
+        "name": "页面说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "notes",
+        "name": "站务记录",
+        "defaultMode": "documentation"
+      }
+    ]
+  },
+  {
+    "id": "sci-hub-wiki",
+    "spaceId": "sci-hub-wiki",
+    "name": "Sci-Hub Wiki",
+    "domain": "镜像导航",
+    "origin": "https://sci-hub.wiki",
+    "description": "三个在用镜像的导航页，只列出入口和使用说明，不存放文献文件。",
+    "accent": "#9f1239",
+    "homeMode": "existing",
+    "columns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录",
+      "备用栏目"
+    ],
+    "yearCategories": [
+      "站务记录"
+    ],
+    "sourceCategories": [
+      "公开页面"
+    ],
+    "version": 1,
+    "author": "Sci-Hub Wiki",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "sci-hub-wiki",
+    "slogan": "Which mirrors are up, and how to use them.",
+    "publicColumns": [
+      "镜像入口",
+      "使用说明",
+      "页面说明",
+      "站务记录"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-portal",
+        "label": "镜像入口",
+        "href": "/archive/portal/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-guides",
+        "label": "使用说明",
+        "href": "/archive/guides/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-pages",
+        "label": "页面说明",
+        "href": "/archive/pages/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-notes",
+        "label": "站务记录",
+        "href": "/archive/notes/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "portal",
+        "name": "镜像入口",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "guides",
+        "name": "使用说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "pages",
+        "name": "页面说明",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "notes",
+        "name": "站务记录",
+        "defaultMode": "documentation"
+      }
+    ]
   }
 ]

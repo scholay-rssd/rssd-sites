@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "sci-hub-bond",
+  "locales": {
+    "en": {
+      "name": "Sci-Hub Bond",
+      "slogan": "A fast mirror entry for a DOI or a link.",
+      "author": "Sci-Hub Bond",
+      "sections": {
+        "portal": "Mirror entry",
+        "guides": "Guides",
+        "pages": "Site pages",
+        "notes": "Site notes"
+      }
+    }
+  }
+}

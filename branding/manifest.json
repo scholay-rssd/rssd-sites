@@ -113,5 +113,25 @@
       "apple": "scholay-help-180.png"
     },
     "source": "Scholay brand mark from academic.png"
+  },
+  "sci-hub-email": {
+    "file": "sci-hub-email.ico",
+    "label": "Sci-Hub Email",
+    "source": "Favicon shipped with the existing https://sci-hub.email frontend"
+  },
+  "sci-hub-bond": {
+    "file": "sci-hub-bond.ico",
+    "label": "Sci-Hub Bond",
+    "source": "Favicon shipped with the existing https://sci-hub.bond frontend"
+  },
+  "sci-hub-store": {
+    "file": "sci-hub-store.ico",
+    "label": "Sci-Hub Store",
+    "source": "Favicon shipped with the existing https://sci-hub.store frontend"
+  },
+  "sci-hub-wiki": {
+    "file": "sci-hub-wiki.ico",
+    "label": "Sci-Hub Wiki",
+    "source": "Favicon shipped with the existing https://sci-hub.wiki frontend"
   }
 }

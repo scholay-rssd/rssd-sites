@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "sci-hub-email",
+  "locales": {
+    "en": {
+      "name": "Sci-Hub Email",
+      "slogan": "Paste a DOI and open a mirror.",
+      "author": "Sci-Hub Email",
+      "sections": {
+        "portal": "Mirror entry",
+        "guides": "Guides",
+        "pages": "Site pages",
+        "notes": "Site notes"
+      }
+    }
+  }
+}

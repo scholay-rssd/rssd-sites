@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "siteId": "sci-hub-store",
+  "sections": [
+    {
+      "id": "portal",
+      "name": "镜像入口",
+      "description": "首页上的镜像入口和打开方式。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "guides",
+      "name": "使用说明",
+      "description": "站内已有的使用说明页。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "pages",
+      "name": "页面说明",
+      "description": "关于、声明和站内固定说明页。",
+      "includes": [],
+      "legacy": false
+    },
+    {
+      "id": "notes",
+      "name": "站务记录",
+      "description": "镜像入口页本身的变更记录。",
+      "includes": [],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}

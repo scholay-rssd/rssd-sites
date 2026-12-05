@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "sci-hub-wiki",
+  "locales": {
+    "en": {
+      "name": "Sci-Hub Wiki",
+      "slogan": "Which mirrors are up, and how to use them.",
+      "author": "Sci-Hub Wiki",
+      "sections": {
+        "portal": "Mirror entry",
+        "guides": "Guides",
+        "pages": "Site pages",
+        "notes": "Site notes"
+      }
+    }
+  }
+}

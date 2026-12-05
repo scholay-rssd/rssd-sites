@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "sci-hub-store",
+  "locales": {
+    "en": {
+      "name": "Sci-Hub Store",
+      "slogan": "Open a reference from the public mirror page.",
+      "author": "Sci-Hub Store",
+      "sections": {
+        "portal": "Mirror entry",
+        "guides": "Guides",
+        "pages": "Site pages",
+        "notes": "Site notes"
+      }
+    }
+  }
+}
