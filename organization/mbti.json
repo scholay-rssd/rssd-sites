@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "siteId": "mbti",
+  "sections": [
+    {
+      "id": "types",
+      "name": "人格图鉴",
+      "description": "十六种类型的画像与认知功能。",
+      "includes": [
+        "column-1",
+        "column-5"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "research",
+      "name": "人格研究",
+      "description": "人格心理学研究：MBTI 的证据与争议，以及和大五人格的对照。",
+      "includes": [
+        "column-2"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "academia",
+      "name": "学术人格",
+      "description": "类型与读研读博、选导师、组会、科研协作。",
+      "includes": [
+        "column-3"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "careers",
+      "name": "性格职场",
+      "description": "类型与学术职业、业界职业的选择。",
+      "includes": [
+        "column-4"
+      ],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}

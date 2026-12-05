@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "scholay-univ",
+  "locales": {
+    "en": {
+      "name": "Scholay Graduate Schools",
+      "slogan": "Know a school before you apply",
+      "author": "Scholay Graduate Schools",
+      "sections": {
+        "graduate-schools": "Graduate Schools",
+        "research": "Research Strengths",
+        "admissions": "Graduate Admissions",
+        "degrees": "Degree Recognition"
+      }
+    }
+  }
+}

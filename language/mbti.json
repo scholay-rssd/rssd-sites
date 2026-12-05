@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "mbti",
+  "locales": {
+    "en": {
+      "name": "Types at Work",
+      "slogan": "Know the type, know yourself",
+      "author": "Types at Work",
+      "sections": {
+        "types": "Type Profiles",
+        "research": "Personality Research",
+        "academia": "Types in Academia",
+        "careers": "Types and Careers"
+      }
+    }
+  }
+}

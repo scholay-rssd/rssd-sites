@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "scholay-mba",
+  "locales": {
+    "en": {
+      "name": "Scholay MBA",
+      "slogan": "Management as practice and scholarship",
+      "author": "Scholay MBA",
+      "sections": {
+        "programs": "Programs",
+        "exams": "Exams & Applications",
+        "research": "Management Research",
+        "doctoral": "Business PhD"
+      }
+    }
+  }
+}

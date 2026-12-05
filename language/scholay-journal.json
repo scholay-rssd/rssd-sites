@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "scholay-journal",
+  "locales": {
+    "en": {
+      "name": "Scholay Journals",
+      "slogan": "Find the right home for your research",
+      "author": "Scholay Journals",
+      "sections": {
+        "journals": "Journal Profiles",
+        "submission": "Submission Practice",
+        "calls": "Calls for Papers",
+        "publishing": "Publishing Watch"
+      }
+    }
+  }
+}
