@@ -1985,5 +1985,136 @@
         "defaultMode": "documentation"
       }
     ]
+  },
+  {
+    "id": "scholay-med",
+    "spaceId": "scholay-med",
+    "name": "学者医学",
+    "domain": "医学科普与临床研究",
+    "origin": "https://med.scholay.com",
+    "description": "讲证据的医学",
+    "accent": "#2f6f68",
+    "homeMode": "engine",
+    "columns": [
+      "医学科普",
+      "医学前沿",
+      "指南解读",
+      "临床研究",
+      "资料汇编"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "资料汇编"
+    ],
+    "version": 1,
+    "author": "学者医学",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "journal",
+    "slogan": "讲证据的医学",
+    "publicColumns": [
+      "医学科普",
+      "医学前沿",
+      "指南解读",
+      "临床研究"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-popular",
+        "label": "医学科普",
+        "href": "/archive/popular/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-frontiers",
+        "label": "医学前沿",
+        "href": "/archive/frontiers/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-guidelines",
+        "label": "指南解读",
+        "href": "/archive/guidelines/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-clinical-research",
+        "label": "临床研究",
+        "href": "/archive/clinical-research/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "popular",
+        "name": "医学科普",
+        "defaultMode": "encyclopedia",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "frontiers",
+        "name": "医学前沿",
+        "defaultMode": "observation",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "guidelines",
+        "name": "指南解读",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "clinical-research",
+        "name": "临床研究",
+        "defaultMode": "documentation",
+        "workTypes": [
+          "article",
+          "note"
+        ]
+      }
+    ]
   }
 ]

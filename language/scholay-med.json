@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "siteId": "scholay-med",
+  "locales": {
+    "en": {
+      "name": "Scholay Medicine",
+      "slogan": "Medicine, with the evidence",
+      "author": "Scholay Medicine",
+      "sections": {
+        "popular": "Health Explained",
+        "frontiers": "Medical Frontiers",
+        "guidelines": "Guideline Updates",
+        "clinical-research": "Clinical Research"
+      }
+    }
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "siteId": "scholay-med",
+  "sections": [
+    {
+      "id": "popular",
+      "name": "医学科普",
+      "description": "常见疾病、检查和用药常识，依据临床指南与权威机构资料。",
+      "includes": [
+        "column-1",
+        "column-5"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "frontiers",
+      "name": "医学前沿",
+      "description": "重要论文、新药审批与新疗法进展。",
+      "includes": [
+        "column-2"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "guidelines",
+      "name": "指南解读",
+      "description": "国内外临床指南与专家共识的更新和对照。",
+      "includes": [
+        "column-3"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "clinical-research",
+      "name": "临床研究",
+      "description": "临床试验设计、循证医学方法、统计与报告规范。",
+      "includes": [
+        "column-4"
+      ],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}
