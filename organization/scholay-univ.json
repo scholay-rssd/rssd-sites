@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "siteId": "scholay-univ",
+  "sections": [
+    {
+      "id": "graduate-schools",
+      "name": "研究生院",
+      "description": "一校一页：研究生院概况、硕博学位项目、学科设置与官方入口。",
+      "includes": [
+        "column-1",
+        "column-5"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "research",
+      "name": "科研实力",
+      "description": "重点实验室、研究机构、优势学科与论文产出。",
+      "includes": [
+        "column-2"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "admissions",
+      "name": "读研申请",
+      "description": "硕博招生、申请材料、奖学金与联系导师。",
+      "includes": [
+        "column-3"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "degrees",
+      "name": "学位认证",
+      "description": "海外学位的国内认证，以及联合培养、交换和访学。",
+      "includes": [
+        "column-4"
+      ],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}

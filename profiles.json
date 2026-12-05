@@ -1469,5 +1469,521 @@
         "articleCards": true
       }
     ]
+  },
+  {
+    "id": "scholay-journal",
+    "spaceId": "scholay-journal",
+    "name": "期刊指南",
+    "domain": "学术期刊与投稿",
+    "origin": "https://journal.scholay.com",
+    "description": "选对期刊，好研究被看见",
+    "accent": "#2f5d7c",
+    "homeMode": "engine",
+    "columns": [
+      "期刊百科",
+      "投稿实务",
+      "征稿特刊",
+      "出版观察",
+      "资料汇编"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "资料汇编"
+    ],
+    "version": 1,
+    "author": "期刊指南",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "journal",
+    "slogan": "选对期刊，好研究被看见",
+    "publicColumns": [
+      "期刊百科",
+      "投稿实务",
+      "征稿特刊",
+      "出版观察"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-journals",
+        "label": "期刊百科",
+        "href": "/archive/journals/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-submission",
+        "label": "投稿实务",
+        "href": "/archive/submission/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-calls",
+        "label": "征稿特刊",
+        "href": "/archive/calls/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-publishing",
+        "label": "出版观察",
+        "href": "/archive/publishing/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "journals",
+        "name": "期刊百科",
+        "defaultMode": "encyclopedia",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "submission",
+        "name": "投稿实务",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "calls",
+        "name": "征稿特刊",
+        "defaultMode": "xiwen",
+        "workTypes": [
+          "article",
+          "note"
+        ]
+      },
+      {
+        "id": "publishing",
+        "name": "出版观察",
+        "defaultMode": "observation",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      }
+    ]
+  },
+  {
+    "id": "scholay-mba",
+    "spaceId": "scholay-mba",
+    "name": "学者商学院",
+    "domain": "商学教育与管理研究",
+    "origin": "https://mba.scholay.com",
+    "description": "管理是实践，也是学问",
+    "accent": "#7a3f32",
+    "homeMode": "engine",
+    "columns": [
+      "院校项目",
+      "备考申请",
+      "管理研究",
+      "商科读博",
+      "资料汇编"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "资料汇编"
+    ],
+    "version": 1,
+    "author": "学者商学院",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "journal",
+    "slogan": "管理是实践，也是学问",
+    "publicColumns": [
+      "院校项目",
+      "备考申请",
+      "管理研究",
+      "商科读博"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-programs",
+        "label": "院校项目",
+        "href": "/archive/programs/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-exams",
+        "label": "备考申请",
+        "href": "/archive/exams/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-research",
+        "label": "管理研究",
+        "href": "/archive/research/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-doctoral",
+        "label": "商科读博",
+        "href": "/archive/doctoral/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "programs",
+        "name": "院校项目",
+        "defaultMode": "encyclopedia",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "exams",
+        "name": "备考申请",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "research",
+        "name": "管理研究",
+        "defaultMode": "observation",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "doctoral",
+        "name": "商科读博",
+        "defaultMode": "documentation"
+      }
+    ]
+  },
+  {
+    "id": "mbti",
+    "spaceId": "mbti",
+    "name": "性格职场",
+    "domain": "人格类型与学术生活",
+    "origin": "https://mbti.mba",
+    "description": "认识类型，也认识自己",
+    "accent": "#4f5d8f",
+    "homeMode": "engine",
+    "columns": [
+      "人格图鉴",
+      "人格研究",
+      "学术人格",
+      "性格职场",
+      "资料汇编"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "资料汇编"
+    ],
+    "version": 1,
+    "author": "性格职场",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "journal",
+    "slogan": "认识类型，也认识自己",
+    "publicColumns": [
+      "人格图鉴",
+      "人格研究",
+      "学术人格",
+      "性格职场"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-types",
+        "label": "人格图鉴",
+        "href": "/archive/types/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-research",
+        "label": "人格研究",
+        "href": "/archive/research/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-academia",
+        "label": "学术人格",
+        "href": "/archive/academia/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-careers",
+        "label": "性格职场",
+        "href": "/archive/careers/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "types",
+        "name": "人格图鉴",
+        "defaultMode": "encyclopedia",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "research",
+        "name": "人格研究",
+        "defaultMode": "observation",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "academia",
+        "name": "学术人格",
+        "defaultMode": "documentation",
+        "workTypes": [
+          "article",
+          "note"
+        ]
+      },
+      {
+        "id": "careers",
+        "name": "性格职场",
+        "defaultMode": "documentation"
+      }
+    ]
+  },
+  {
+    "id": "scholay-univ",
+    "spaceId": "scholay-univ",
+    "name": "全球研究生院",
+    "domain": "全球高校与研究生教育",
+    "origin": "https://univ.scholay.com",
+    "description": "读研之前，先看清一所学校",
+    "accent": "#2e5f6b",
+    "homeMode": "engine",
+    "columns": [
+      "研究生院",
+      "科研实力",
+      "读研申请",
+      "学位认证",
+      "资料汇编"
+    ],
+    "yearCategories": [
+      "活动日程"
+    ],
+    "sourceCategories": [
+      "资料汇编"
+    ],
+    "version": 1,
+    "author": "全球研究生院",
+    "timezone": "Asia/Shanghai",
+    "retainLocal": true,
+    "themeId": "journal",
+    "slogan": "读研之前，先看清一所学校",
+    "publicColumns": [
+      "研究生院",
+      "科研实力",
+      "读研申请",
+      "学位认证"
+    ],
+    "layout": "articles",
+    "services": {
+      "guestbook": {
+        "enabled": false
+      }
+    },
+    "navigation": [
+      {
+        "id": "section-graduate-schools",
+        "label": "研究生院",
+        "href": "/archive/graduate-schools/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-research",
+        "label": "科研实力",
+        "href": "/archive/research/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-admissions",
+        "label": "读研申请",
+        "href": "/archive/admissions/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "section-degrees",
+        "label": "学位认证",
+        "href": "/archive/degrees/",
+        "view": "section",
+        "group": "section"
+      },
+      {
+        "id": "feed",
+        "label": "全部文章",
+        "href": "/archive/",
+        "view": "feed",
+        "group": "entrance",
+        "match": [
+          "/archive/",
+          "/news/",
+          "/journal/",
+          "/project-notes/"
+        ]
+      },
+      {
+        "id": "about",
+        "label": "关于",
+        "href": "/about/",
+        "view": "about",
+        "group": "entrance"
+      }
+    ],
+    "languages": [
+      "zh-CN",
+      "en"
+    ],
+    "sections": [
+      {
+        "id": "graduate-schools",
+        "name": "研究生院",
+        "defaultMode": "encyclopedia",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "research",
+        "name": "科研实力",
+        "defaultMode": "observation",
+        "workTypes": [
+          "article",
+          "note"
+        ],
+        "articleCards": true
+      },
+      {
+        "id": "admissions",
+        "name": "读研申请",
+        "defaultMode": "documentation"
+      },
+      {
+        "id": "degrees",
+        "name": "学位认证",
+        "defaultMode": "documentation"
+      }
+    ]
   }
 ]

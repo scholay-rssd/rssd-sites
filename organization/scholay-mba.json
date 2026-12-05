@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "siteId": "scholay-mba",
+  "sections": [
+    {
+      "id": "programs",
+      "name": "院校项目",
+      "description": "MBA、EMBA 等专业学位项目：学制、方向、认证与招生入口。",
+      "includes": [
+        "column-1",
+        "column-5"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "exams",
+      "name": "备考申请",
+      "description": "管理类联考、GMAT/GRE、提前面试与申请材料。",
+      "includes": [
+        "column-2"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "research",
+      "name": "管理研究",
+      "description": "管理学顶刊、经典论文与研究前沿。",
+      "includes": [
+        "column-3"
+      ],
+      "legacy": false
+    },
+    {
+      "id": "doctoral",
+      "name": "商科读博",
+      "description": "商科博士、DBA 与商学院的学术职业。",
+      "includes": [
+        "column-4"
+      ],
+      "legacy": false
+    }
+  ],
+  "hubs": [],
+  "bindings": []
+}

@@ -113,5 +113,49 @@
       "apple": "scholay-help-180.png"
     },
     "source": "Scholay brand mark from academic.png"
+  },
+  "scholay-journal": {
+    "file": "academic.png",
+    "label": "期刊指南",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "scholay-journal.ico",
+      "png32": "scholay-journal-32.png",
+      "apple": "scholay-journal-180.png"
+    },
+    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+  },
+  "scholay-mba": {
+    "file": "academic.png",
+    "label": "学者商学院",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "scholay-mba.ico",
+      "png32": "scholay-mba-32.png",
+      "apple": "scholay-mba-180.png"
+    },
+    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+  },
+  "mbti": {
+    "file": "academic.png",
+    "label": "性格职场",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "mbti.ico",
+      "png32": "mbti-32.png",
+      "apple": "mbti-180.png"
+    },
+    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+  },
+  "scholay-univ": {
+    "file": "academic.png",
+    "label": "全球研究生院",
+    "version": "scholay-1",
+    "icons": {
+      "ico": "scholay-univ.ico",
+      "png32": "scholay-univ-32.png",
+      "apple": "scholay-univ-180.png"
+    },
+    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
   }
 }
