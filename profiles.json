@@ -1475,7 +1475,7 @@
     "spaceId": "scholay-journal",
     "name": "期刊指南",
     "domain": "学术期刊与投稿",
-    "origin": "https://journal.scholay.com",
+    "origin": "https://journals.scholay.com",
     "description": "选对期刊，好研究被看见",
     "accent": "#2f5d7c",
     "homeMode": "engine",
