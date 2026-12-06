@@ -52,15 +52,6 @@
       "description": "Scholay 新功能、特色功能、会员与活动的介绍。",
       "includes": [],
       "legacy": false
-    },
-    {
-      "id": "tutorials",
-      "name": "功能教程",
-      "description": "按功能查找入口、操作步骤和可核对的结果。",
-      "includes": [
-        "column-1"
-      ],
-      "legacy": true
     }
   ],
   "hubs": [],

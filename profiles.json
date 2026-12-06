@@ -1353,7 +1353,7 @@
     "accent": "#28624d",
     "homeMode": "engine",
     "columns": [
-      "功能教程",
+      "账户与会员",
       "任务演示",
       "参考资料",
       "活动日程",
@@ -1515,6 +1515,7 @@
         "name": "功能教程",
         "defaultMode": "documentation",
         "articleCards": true,
+        "enabled": false,
         "writable": false
       }
     ]
