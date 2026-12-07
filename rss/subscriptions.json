@@ -479,20 +479,6 @@
           "connectorId": null
         },
         {
-          "id": "feed-146a4f4886f2ea787fa7d870",
-          "url": "https://www.sciencenet.cn/xml/blog.aspx",
-          "siteUrl": "http://blog.sciencenet.cn/",
-          "title": "科学网博客RSS——所有文章",
-          "folderId": "folder-10",
-          "sourceType": "rss",
-          "customTitle": true,
-          "refreshIntervalMin": null,
-          "autoTranslate": false,
-          "openMode": null,
-          "archived": false,
-          "connectorId": null
-        },
-        {
           "id": "feed-1586aa2d545545fa4497a0fa",
           "url": "https://rss.cnki.net/knavi/rss/YYSB?pcode=CJFD,CCJD",
           "siteUrl": "https://navi.cnki.net/knavi/journals/YYSB/detail?uniplatform=NZKPT",
@@ -1277,6 +1263,20 @@
           "connectorId": null
         },
         {
+          "id": "feed-4d50ee3f9a182e22409e2a8a",
+          "url": "https://www.sciencenet.cn/xml/blog.aspx",
+          "siteUrl": "http://blog.sciencenet.cn/",
+          "title": "科学网博客RSS——所有文章",
+          "folderId": "folder-10",
+          "sourceType": "rss",
+          "customTitle": true,
+          "refreshIntervalMin": null,
+          "autoTranslate": false,
+          "openMode": null,
+          "archived": false,
+          "connectorId": null
+        },
+        {
           "id": "feed-4ef82913fca35c4dd46c5382",
           "url": "https://calenda.org/feed.php?type=47",
           "siteUrl": "https://calenda.org/search?primary=ftype&ftype=47",
@@ -1856,20 +1856,6 @@
           "siteUrl": "https://navi.cnki.net/knavi/journals/DQWX/detail?uniplatform=NZKPT",
           "title": "地球物理学报-CNKI",
           "folderId": "folder-11",
-          "sourceType": "rss",
-          "customTitle": true,
-          "refreshIntervalMin": null,
-          "autoTranslate": false,
-          "openMode": null,
-          "archived": false,
-          "connectorId": null
-        },
-        {
-          "id": "feed-7c20d8be7d63d6b94638c69b",
-          "url": "https://www.sciencenet.cn/xml/classinfo.aspx?di=0",
-          "siteUrl": "http://www.sciencenet.cn/classinfo/",
-          "title": "科学网招生招聘RSS——所有信息",
-          "folderId": "folder-6",
           "sourceType": "rss",
           "customTitle": true,
           "refreshIntervalMin": null,
@@ -2503,6 +2489,20 @@
           "sourceType": "rss",
           "customTitle": true,
           "refreshIntervalMin": 180,
+          "autoTranslate": false,
+          "openMode": null,
+          "archived": false,
+          "connectorId": null
+        },
+        {
+          "id": "feed-aa700d67b02f2ef76e96a7ee",
+          "url": "https://www.sciencenet.cn/xml/classinfo.aspx?di=0",
+          "siteUrl": "http://www.sciencenet.cn/classinfo/",
+          "title": "科学网招生招聘RSS——所有信息",
+          "folderId": "folder-6",
+          "sourceType": "rss",
+          "customTitle": true,
+          "refreshIntervalMin": null,
           "autoTranslate": false,
           "openMode": null,
           "archived": false,
