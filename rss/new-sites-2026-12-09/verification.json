@@ -1,0 +1,2070 @@
+{
+ "checkedAt": "2026-12-09",
+ "rule": "HTTP 200 after redirects; parses as RSS, Atom, RDF or JSON Feed; at least one entry; newest dated entry within 90 days",
+ "feeds": [
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "Zotero Blog",
+   "url": "https://www.zotero.org/blog/feed/",
+   "newestEntry": "2026-10-05",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "JabRef Blog",
+   "url": "https://blog.jabref.org/feed.xml",
+   "newestEntry": "2026-11-26",
+   "entries": 5
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "Aaron Tay's Musings about Librarianship",
+   "url": "https://aarontay.substack.com/feed",
+   "newestEntry": "2026-11-18",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "PubMed New and Noteworthy (NLM Technical Bulletin)",
+   "url": "https://www.nlm.nih.gov/rss/auto/PubMedNews.rss",
+   "newestEntry": "2026-11-27",
+   "entries": 18
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "OpenAlex Blog",
+   "url": "https://blog.openalex.org/feed/",
+   "newestEntry": "2026-12-05",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "Crossref Blog",
+   "url": "https://www.crossref.org/blog/index.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 699
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "CORE Blog",
+   "url": "https://blog.core.ac.uk/feed/",
+   "newestEntry": "2026-12-01",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "Ithaka S+R",
+   "url": "https://sr.ithaka.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "文献检索与管理",
+   "title": "大学图书馆学报",
+   "url": "https://rss.cnki.net/knavi/rss/DXTS?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-06",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "Overleaf Blog",
+   "url": "https://www.overleaf.com/blog/feed",
+   "newestEntry": "2026-12-08",
+   "entries": 5
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "patter (Pat Thomson)",
+   "url": "https://patthomson.net/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "The Research Whisperer",
+   "url": "https://researchwhisperer.org/feed/",
+   "newestEntry": "2026-11-23",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "The Scholarly Kitchen",
+   "url": "https://scholarlykitchen.sspnet.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "Retraction Watch",
+   "url": "https://retractionwatch.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "LSE Impact Blog",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "Nature Careers",
+   "url": "https://www.nature.com/subjects/careers.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "编辑学报",
+   "url": "https://rss.cnki.net/knavi/rss/BJXB?pcode=CJFD,CCJD",
+   "newestEntry": "2026-11-18",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "写作与投稿",
+   "title": "科技与出版",
+   "url": "https://rss.cnki.net/knavi/rss/KJYU?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-02",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "Ai2 Blog",
+   "url": "https://allenai.org/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 25
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "One Useful Thing (Ethan Mollick)",
+   "url": "https://www.oneusefulthing.org/feed",
+   "newestEntry": "2026-11-30",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "Posit Open Source Blog",
+   "url": "https://opensource.posit.co/blog/index.xml",
+   "newestEntry": "2026-12-04",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "FlowingData",
+   "url": "https://flowingdata.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "storytelling with data",
+   "url": "https://www.storytellingwithdata.com/blog?format=rss",
+   "newestEntry": "2026-12-04",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "Nightingale (Data Visualization Society)",
+   "url": "https://nightingaledvs.com/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "宝玉的分享",
+   "url": "https://s.baoyu.io/feed.xml",
+   "newestEntry": "2026-10-20",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "量子位",
+   "url": "https://www.qbitai.com/feed",
+   "newestEntry": "2026-12-09",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "少数派",
+   "url": "https://sspai.com/feed",
+   "newestEntry": "2026-12-09",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "科研助手与绘图",
+   "title": "数据分析与知识发现",
+   "url": "https://rss.cnki.net/knavi/rss/XDTQ?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-07",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Statistical Modeling, Causal Inference, and Social Science",
+   "url": "https://statmodeling.stat.columbia.edu/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Statistics By Jim",
+   "url": "https://statisticsbyjim.com/feed/",
+   "newestEntry": "2026-12-01",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Data Colada",
+   "url": "https://datacolada.org/feed",
+   "newestEntry": "2026-11-10",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Scott's Mixtape Substack",
+   "url": "https://causalinf.substack.com/feed",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Statistical Thinking (Frank Harrell)",
+   "url": "https://www.fharrell.com/index.xml",
+   "newestEntry": "2026-11-13",
+   "entries": 78
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Integration and Implementation Insights",
+   "url": "https://i2insights.org/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "Research Design Review",
+   "url": "https://researchdesignreview.com/feed/",
+   "newestEntry": "2026-11-30",
+   "entries": 3
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "方法图解",
+   "title": "科学空间",
+   "url": "https://kexue.fm/feed",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "产品动态",
+   "title": "Obsidian Changelog",
+   "url": "https://obsidian.md/changelog.xml",
+   "newestEntry": "2026-12-02",
+   "entries": 508
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "产品动态",
+   "title": "Typst Blog",
+   "url": "https://typst.app/blog/rss.xml",
+   "newestEntry": "2026-12-01",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "产品动态",
+   "title": "The LaTeX Project",
+   "url": "https://www.latex-project.org/feed.xml",
+   "newestEntry": "2026-11-30",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "产品动态",
+   "title": "ORCID",
+   "url": "https://info.orcid.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-help",
+   "folder": "产品动态",
+   "title": "arXiv Blog",
+   "url": "https://blog.arxiv.org/feed/",
+   "newestEntry": "2026-11-25",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "Journalology",
+   "url": "https://newsletter.journalology.com/feed",
+   "newestEntry": "2026-12-06",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "DOAJ Blog",
+   "url": "https://blog.doaj.org/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "Crossref Blog",
+   "url": "https://www.crossref.org/blog/index.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 699
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "ISSN International Centre",
+   "url": "https://www.issn.org/feed/",
+   "newestEntry": "2026-11-05",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "Cabells – The Source",
+   "url": "https://blog.cabells.com/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "NCBI Insights",
+   "url": "https://ncbiinsights.ncbi.nlm.nih.gov/feed/",
+   "newestEntry": "2026-11-24",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "OpenAlex Blog",
+   "url": "https://blog.openalex.org/feed/",
+   "newestEntry": "2026-12-05",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "Leiden Madtrics (CWTS)",
+   "url": "https://www.leidenmadtrics.nl/feed",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "DORA",
+   "url": "https://sfdora.org/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "STM Publishing News",
+   "url": "https://www.stm-publishing.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "期刊百科",
+   "title": "IEEE中国",
+   "url": "https://cn.ieee.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "Nature – Peer review",
+   "url": "https://www.nature.com/subjects/peer-review.rss",
+   "newestEntry": "2026-11-18",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "Nature – Careers",
+   "url": "https://www.nature.com/subjects/careers.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "Research Integrity and Peer Review (BMC)",
+   "url": "https://link.springer.com/search.rss?facet-journal-id=41073",
+   "newestEntry": "2026-12-01",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "European Science Editing (EASE)",
+   "url": "https://ese.arphahub.com/rss",
+   "newestEntry": "2026-11-24",
+   "entries": 100
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "ASAPbio",
+   "url": "https://asapbio.org/feed/",
+   "newestEntry": "2026-12-03",
+   "entries": 6
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "Patter (Pat Thomson)",
+   "url": "https://patthomson.net/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "The Research Whisperer",
+   "url": "https://researchwhisperer.org/feed/",
+   "newestEntry": "2026-11-23",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "AIP Publishing",
+   "url": "https://publishing.aip.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "ORCID",
+   "url": "https://info.orcid.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "投稿实务",
+   "title": "编辑学报",
+   "url": "https://rss.cnki.net/knavi/rss/BJXB?pcode=CJFD,CCJD",
+   "newestEntry": "2026-11-18",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "征稿特刊",
+   "title": "IEEE Computer Society – Calls for Papers",
+   "url": "https://www.computer.org/category/call-for-papers/feed/",
+   "newestEntry": "2026-12-03",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "征稿特刊",
+   "title": "IEEE IES ITeN – Announcements",
+   "url": "https://iten.ieee-ies.org/category/announcement/feed/",
+   "newestEntry": "2026-12-03",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "征稿特刊",
+   "title": "IEEE GRSS",
+   "url": "https://www.grss-ieee.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "征稿特刊",
+   "title": "IEEE TEMS",
+   "url": "https://www.ieee-tems.org/feed/",
+   "newestEntry": "2026-12-06",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "征稿特刊",
+   "title": "RSC Chemical Science Blog",
+   "url": "https://blogs.rsc.org/sc/feed/",
+   "newestEntry": "2026-11-23",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "The Scholarly Kitchen",
+   "url": "https://scholarlykitchen.sspnet.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Retraction Watch",
+   "url": "https://retractionwatch.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "STM Association",
+   "url": "https://stm-assoc.org/feed/",
+   "newestEntry": "2026-12-03",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "OASPA",
+   "url": "https://www.oaspa.org/feed/",
+   "newestEntry": "2026-12-03",
+   "entries": 8
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Society for Scholarly Publishing",
+   "url": "https://www.sspnet.org/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "UKSG",
+   "url": "https://www.uksg.org/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Ithaka S+R",
+   "url": "https://sr.ithaka.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "SPARC",
+   "url": "https://sparcopen.org/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "cOAlition S – Plan S Blog",
+   "url": "https://coalition-s.org/blog/feed/",
+   "newestEntry": "2026-10-22",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "LSE Impact Blog",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Science Integrity Digest",
+   "url": "https://scienceintegritydigest.com/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Upstream (FORCE11)",
+   "url": "https://upstream.force11.org/latest/rss/",
+   "newestEntry": "2026-12-08",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Nature – Publishing",
+   "url": "https://www.nature.com/subjects/publishing.rss",
+   "newestEntry": "2026-12-04",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Learned Publishing",
+   "url": "https://onlinelibrary.wiley.com/feed/17414857/most-recent",
+   "newestEntry": "2026-12-04",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "Taylor & Francis Newsroom",
+   "url": "https://newsroom.taylorandfrancisgroup.com/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "IOP Publishing",
+   "url": "https://ioppublishing.org/feed/",
+   "newestEntry": "2026-11-20",
+   "entries": 8
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "SciELO in Perspective",
+   "url": "https://blog.scielo.org/en/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-journal",
+   "folder": "出版观察",
+   "title": "科技与出版",
+   "url": "https://rss.cnki.net/knavi/rss/KJYU?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-02",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Poets&Quants",
+   "url": "https://feeds.feedburner.com/poetsandquants",
+   "newestEntry": "2026-12-02",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "FT Business Education",
+   "url": "https://www.ft.com/business-education?format=rss",
+   "newestEntry": "2026-12-07",
+   "entries": 25
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Clear Admit News",
+   "url": "https://www.clearadmit.com/category/news/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 100
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "CUHK Business School",
+   "url": "https://www.bschool.cuhk.edu.hk/feed/",
+   "newestEntry": "2026-12-09",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Cambridge Judge Business School News",
+   "url": "https://www.jbs.cam.ac.uk/category/insight/news/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Warwick Business School News",
+   "url": "https://www.wbs.ac.uk/news/rss/",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Berkeley Haas News",
+   "url": "https://newsroom.haas.berkeley.edu/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "MIT News – MIT Sloan School of Management",
+   "url": "https://news.mit.edu/topic/mitsloan-school-management-rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "UVA Darden School of Business",
+   "url": "https://www.darden.virginia.edu/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "院校项目",
+   "title": "Cambridge MBA Stories",
+   "url": "https://www.cambridgembastories.com/feed/",
+   "newestEntry": "2026-10-30",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "Clear Admit Admissions Tips",
+   "url": "https://www.clearadmit.com/category/admissions-tips/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 100
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "Wharton MBA Admissions Blog",
+   "url": "https://mba.wharton.upenn.edu/category/mba-admissions/feed/",
+   "newestEntry": "2026-11-10",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "Texas McCombs MBA Insider",
+   "url": "https://blogs.mccombs.utexas.edu/mba-insider/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "Duke Daytime MBA Student Blog",
+   "url": "https://blogs.fuqua.duke.edu/duke-mba/feed",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "mbaMission Blog",
+   "url": "https://www.mbamission.com/blog/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 5
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "备考申请",
+   "title": "e-GMAT Blog",
+   "url": "https://e-gmat.com/blogs/feed/",
+   "newestEntry": "2026-10-23",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Kellogg Insight",
+   "url": "https://insight.kellogg.northwestern.edu/feed/rss/",
+   "newestEntry": "2026-12-07",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Yale Insights",
+   "url": "https://insights.som.yale.edu/rss/all/rss.xml",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "MIT Sloan Management Review",
+   "url": "https://sloanreview.mit.edu/feed/",
+   "newestEntry": "2026-11-24",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "LSE Business Review",
+   "url": "https://blogs.lse.ac.uk/businessreview/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "CKGSB Knowledge",
+   "url": "https://english.ckgsb.edu.cn/knowledge/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Academy of Management Journal",
+   "url": "https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=amj",
+   "newestEntry": "2026-10-14",
+   "entries": 9
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Administrative Science Quarterly",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=asqa",
+   "newestEntry": "2026-11-26",
+   "entries": 27
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Strategic Management Journal",
+   "url": "https://onlinelibrary.wiley.com/action/showFeed?jc=10970266&type=etoc&feed=rss",
+   "newestEntry": "2026-12-03",
+   "entries": 46
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "Management Science",
+   "url": "https://pubsonline.informs.org/action/showFeed?type=etoc&feed=rss&jc=mnsc",
+   "newestEntry": "2026-12-07",
+   "entries": 326
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "管理世界",
+   "url": "https://rss.cnki.net/knavi/rss/GLSJ?pcode=CJFD,CCJD",
+   "newestEntry": "2026-11-04",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "南开管理评论",
+   "url": "https://rss.cnki.net/knavi/rss/LKGP?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "管理科学学报",
+   "url": "https://rss.cnki.net/knavi/rss/JCYJ?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-06",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "管理学报",
+   "url": "https://rss.cnki.net/knavi/rss/GLXB?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "外国经济与管理",
+   "url": "https://rss.cnki.net/knavi/rss/WGJG?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-07",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "管理研究",
+   "title": "管理评论",
+   "url": "https://rss.cnki.net/knavi/rss/ZWGD?pcode=CJFD,CCJD",
+   "newestEntry": "2026-12-03",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Academy of Management News",
+   "url": "https://www.aom.org/feed/",
+   "newestEntry": "2026-11-24",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "中国管理研究国际学会（IACMR）",
+   "url": "https://iacmr.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Organizational Research Methods",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=orma",
+   "newestEntry": "2026-11-23",
+   "entries": 22
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Journal of Management Inquiry",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=jmia",
+   "newestEntry": "2026-11-20",
+   "entries": 18
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Academy of Management Learning & Education",
+   "url": "https://journals.aom.org/action/showFeed?type=etoc&feed=rss&jc=amle",
+   "newestEntry": "2026-12-04",
+   "entries": 9
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Journal of Management Education",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=jmea",
+   "newestEntry": "2026-12-08",
+   "entries": 32
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Inside Higher Ed",
+   "url": "https://www.insidehighered.com/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Nature Careers",
+   "url": "https://www.nature.com/subjects/careers.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "LSE Impact Blog",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Patter",
+   "url": "https://patthomson.net/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-mba",
+   "folder": "商科读博",
+   "title": "Retraction Watch",
+   "url": "https://retractionwatch.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "Truity: True You Journal",
+   "url": "https://www.truity.com/blog/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 60
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "Psychology Junkie",
+   "url": "https://www.psychologyjunkie.com/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "Psyche: Personality",
+   "url": "https://psyche.co/understand/personality/feed.rss",
+   "newestEntry": "2026-09-25",
+   "entries": 20
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "The Conversation: Personality",
+   "url": "https://theconversation.com/topics/personality-23086/articles.atom",
+   "newestEntry": "2026-10-30",
+   "entries": 25
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "The Conversation: Personality types",
+   "url": "https://theconversation.com/topics/personality-types-26684/articles.atom",
+   "newestEntry": "2026-11-16",
+   "entries": 25
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "APS: Psychological Science for You",
+   "url": "https://www.psychologicalscience.org/feed",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "Greater Good Magazine",
+   "url": "https://greatergood.berkeley.edu/site/rss",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格图鉴",
+   "title": "PsyPost",
+   "url": "https://www.psypost.org/feed/",
+   "newestEntry": "2026-12-09",
+   "entries": 20
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Journal of Personality",
+   "url": "https://onlinelibrary.wiley.com/feed/14676494/most-recent",
+   "newestEntry": "2026-12-01",
+   "entries": 58
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "European Journal of Personality",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=erpa",
+   "newestEntry": "2026-11-14",
+   "entries": 43
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Journal of Personality and Social Psychology",
+   "url": "https://psycnet.apa.org/journals/psp.rss",
+   "newestEntry": "2026-12-03",
+   "entries": 12
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Personality and Social Psychology Bulletin",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=pspa",
+   "newestEntry": "2026-12-04",
+   "entries": 171
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Personality and Social Psychology Review",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=psra",
+   "newestEntry": "2026-11-30",
+   "entries": 11
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Social Psychological and Personality Science",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=sppa",
+   "newestEntry": "2026-11-30",
+   "entries": 50
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Journal of Personality Assessment",
+   "url": "https://www.tandfonline.com/feed/rss/hjpa20",
+   "newestEntry": "2026-12-03",
+   "entries": 58
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Current Directions in Psychological Science",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=cdpa",
+   "newestEntry": "2026-12-04",
+   "entries": 21
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Nature: Personality (subject feed)",
+   "url": "https://www.nature.com/subjects/personality.rss",
+   "newestEntry": "2026-11-19",
+   "entries": 30
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "SPSP Character & Context",
+   "url": "https://spsp.org/blog---articles.rss",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "ScienceDaily: Psychology",
+   "url": "https://www.sciencedaily.com/rss/mind_brain/psychology.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 60
+  },
+  {
+   "siteId": "mbti",
+   "folder": "人格研究",
+   "title": "Journal of Individual Differences",
+   "url": "https://econtent.hogrefe.com/action/showFeed?type=etoc&feed=rss&jc=jid",
+   "newestEntry": "2026-11-04",
+   "entries": 4
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "Nature Careers",
+   "url": "https://www.nature.com/subjects/careers.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "Nature: Lab life (subject feed)",
+   "url": "https://www.nature.com/subjects/lab-life.rss",
+   "newestEntry": "2026-12-07",
+   "entries": 30
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "Inside Higher Ed",
+   "url": "https://www.insidehighered.com/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "University Affairs",
+   "url": "https://universityaffairs.ca/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "LSE Impact Blog",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "The Research Whisperer",
+   "url": "https://researchwhisperer.org/feed/",
+   "newestEntry": "2026-11-23",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "patter (Pat Thomson)",
+   "url": "https://patthomson.net/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "Scientist Sees Squirrel",
+   "url": "https://scientistseessquirrel.wordpress.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "Studies in Higher Education",
+   "url": "https://www.tandfonline.com/feed/rss/cshe20",
+   "newestEntry": "2026-12-07",
+   "entries": 195
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "科学网 人才高教",
+   "url": "https://www.sciencenet.cn/xml/news-0.aspx?di=9",
+   "newestEntry": "2026-12-09",
+   "entries": 20
+  },
+  {
+   "siteId": "mbti",
+   "folder": "学术人格",
+   "title": "研之有物（中央研究院）",
+   "url": "https://research.sinica.edu.tw/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 12
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Harvard Business Review",
+   "url": "http://feeds.hbr.org/harvardbusiness",
+   "newestEntry": "2026-12-08",
+   "entries": 100
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "MIT Sloan Management Review",
+   "url": "https://sloanreview.mit.edu/feed/",
+   "newestEntry": "2026-11-24",
+   "entries": 20
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Knowledge at Wharton",
+   "url": "https://knowledge.wharton.upenn.edu/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Hogan Assessments Blog",
+   "url": "https://www.hoganassessments.com/blog/feed/",
+   "newestEntry": "2026-11-17",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Journal of Organizational Behavior",
+   "url": "https://onlinelibrary.wiley.com/feed/10991379/most-recent",
+   "newestEntry": "2026-11-28",
+   "entries": 62
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Personnel Psychology",
+   "url": "https://onlinelibrary.wiley.com/feed/17446570/most-recent",
+   "newestEntry": "2026-12-05",
+   "entries": 15
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Journal of Occupational and Organizational Psychology",
+   "url": "https://onlinelibrary.wiley.com/feed/20448325/most-recent",
+   "newestEntry": "2026-12-03",
+   "entries": 18
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Journal of Career Assessment",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=jcaa",
+   "newestEntry": "2026-11-28",
+   "entries": 77
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "Journal of Career Development",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=jcda",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "The Conversation: Workplace",
+   "url": "https://theconversation.com/topics/workplace-2524/articles.atom",
+   "newestEntry": "2026-10-16",
+   "entries": 25
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "80,000 Hours",
+   "url": "https://80000hours.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "經理人 Managertoday",
+   "url": "https://rss.bnextmedia.com.tw/feed/managertoday/",
+   "newestEntry": "2026-12-09",
+   "entries": 5
+  },
+  {
+   "siteId": "mbti",
+   "folder": "性格职场",
+   "title": "人人都是产品经理 职场攻略",
+   "url": "https://www.woshipm.com/category/zhichang/feed",
+   "newestEntry": "2026-12-01",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "MIT News",
+   "url": "https://news.mit.edu/rss/feed",
+   "newestEntry": "2026-12-09",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "Berkeley Graduate Division",
+   "url": "https://grad.berkeley.edu/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "MIT Office of Graduate Education",
+   "url": "https://oge.mit.edu/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 36
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "University of Cambridge News",
+   "url": "https://www.cam.ac.uk/news/feed",
+   "newestEntry": "2026-12-08",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "ETH Zurich News",
+   "url": "https://ethz.ch/en/news-and-events/eth-news/news/_jcr_content.feed",
+   "newestEntry": "2026-12-08",
+   "entries": 100
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "NUS Newsroom",
+   "url": "https://news.nus.edu.sg/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 25
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "Kyoto University News",
+   "url": "https://www.kyoto-u.ac.jp/en/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "UBC News",
+   "url": "https://news.ubc.ca/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 21
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "CUHK Press Releases",
+   "url": "https://apps.cuhk.edu.hk/cuhkwebsite/rss/press-release-rss.aspx?lang=english",
+   "newestEntry": "2026-12-08",
+   "entries": 5
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "澳門大學",
+   "url": "https://www.um.edu.mo/zh-hant/feed/",
+   "newestEntry": "2026-12-09",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "臺大電子報",
+   "url": "https://epaper.ntu.edu.tw/nturss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 45
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "研究生院",
+   "title": "Inside Higher Ed",
+   "url": "https://www.insidehighered.com/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "Nature: Research management",
+   "url": "https://www.nature.com/subjects/research-management.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "Nature: Funding",
+   "url": "https://www.nature.com/subjects/funding.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "NSF News",
+   "url": "https://www.nsf.gov/rss/rss_www_news.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 15
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "UKRI News",
+   "url": "https://www.ukri.org/news/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "Research Professional News",
+   "url": "https://www.researchprofessionalnews.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "Leiden Madtrics (CWTS)",
+   "url": "https://www.leidenmadtrics.nl/feed",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "DORA",
+   "url": "https://sfdora.org/feed/",
+   "newestEntry": "2026-11-26",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "LSE Impact Blog",
+   "url": "https://blogs.lse.ac.uk/impactofsocialsciences/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "科学网新闻·头条",
+   "url": "https://www.sciencenet.cn/xml/news-0.aspx?news=0",
+   "newestEntry": "2026-12-09",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "研之有物（中央研究院）",
+   "url": "https://research.sinica.edu.tw/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "科研实力",
+   "title": "國家科學及技術委員會 最新消息",
+   "url": "https://www.nstc.gov.tw/nstc/rss/news",
+   "newestEntry": "2026-12-04",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "The PIE News",
+   "url": "https://thepienews.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "ICEF Monitor",
+   "url": "https://monitor.icef.com/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 8
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "UK Visas and Immigration (GOV.UK)",
+   "url": "https://www.gov.uk/government/organisations/uk-visas-and-immigration.atom",
+   "newestEntry": "2026-12-09",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "Immigration, Refugees and Citizenship Canada News",
+   "url": "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofcitizenshipandimmigration&sort=publishedDate&orderBy=desc&pick=50&format=atom",
+   "newestEntry": "2026-11-05",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "Erasmus+",
+   "url": "https://erasmus-plus.ec.europa.eu/rss.xml",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "Marie Skłodowska-Curie Actions",
+   "url": "https://marie-sklodowska-curie-actions.ec.europa.eu/rss.xml",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "DAAD 中国",
+   "url": "https://www.daad.org.cn/zh/feed/",
+   "newestEntry": "2026-11-30",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "Schwarzman Scholars",
+   "url": "https://www.schwarzmanscholars.org/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "Nature Careers",
+   "url": "https://www.nature.com/subjects/careers.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "香港政府新聞網·教育與就業",
+   "url": "https://www.news.gov.hk/tc/categories/school_work/html/articlelist.rss.xml",
+   "newestEntry": "2026-12-05",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "教育部即時新聞（臺灣）",
+   "url": "https://www.edu.tw/Rss_News.aspx?n=9E7AC85F1954DDA8",
+   "newestEntry": "2026-12-08",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "读研申请",
+   "title": "中新网·教育",
+   "url": "https://www.chinanews.com.cn/rss/edu.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "WES Advisor Blog",
+   "url": "https://www.wes.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "NACES",
+   "url": "https://naces.org/feed/",
+   "newestEntry": "2026-11-15",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "Ecctis (UK ENIC)",
+   "url": "https://ecctis.com/feed/",
+   "newestEntry": "2026-10-05",
+   "entries": 9
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "ENQA News",
+   "url": "https://www.enqa.eu/news/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 120
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "European Education Area",
+   "url": "https://education.ec.europa.eu/rss.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "Groningen Declaration Network",
+   "url": "https://groningendeclaration.org/feed/",
+   "newestEntry": "2026-12-01",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "Credential Engine",
+   "url": "https://credentialengine.org/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-univ",
+   "folder": "学位认证",
+   "title": "Middle States Commission on Higher Education",
+   "url": "https://www.msche.org/feed/",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "世界卫生组织新闻（中文）",
+   "url": "https://www.who.int/rss-feeds/news-chinese.xml",
+   "newestEntry": "2026-12-01",
+   "entries": 25
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "卫生防护中心·新闻稿及专题",
+   "url": "https://www.chp.gov.hk/rss/pressreleases_zh_cn_RSS.xml",
+   "newestEntry": "2026-12-09",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "卫生防护中心·非传染病直击",
+   "url": "https://www.chp.gov.hk/rss/ncdaware_zh_cn_RSS.xml",
+   "newestEntry": "2026-11-30",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "疾病管制署·新聞稿",
+   "url": "https://www.cdc.gov.tw/RSS/RssXml/Hh094B49-DRwe2RR4eFfrQ?type=1",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "疾病管制署·澄清專區",
+   "url": "https://www.cdc.gov.tw/RSS/RssXml/VYgwM0EtOqAhCmd0iJrhfg?type=4",
+   "newestEntry": "2026-10-20",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "食品藥物管理署·本署新聞",
+   "url": "https://www.fda.gov.tw/TC/rssNews.ashx",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "MedlinePlus New Links",
+   "url": "https://medlineplus.gov/groupfeeds/new.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 98
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "Science-Based Medicine",
+   "url": "https://sciencebasedmedicine.org/feed/",
+   "newestEntry": "2026-12-07",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "Your Local Epidemiologist",
+   "url": "https://yourlocalepidemiologist.substack.com/feed",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "The Conversation – Health",
+   "url": "https://theconversation.com/uk/health/articles.atom",
+   "newestEntry": "2026-12-08",
+   "entries": 25
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学科普",
+   "title": "Cancer Research UK – Cancer News",
+   "url": "https://news.cancerresearchuk.org/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 12
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "The New England Journal of Medicine",
+   "url": "https://www.nejm.org/action/showFeed?jc=nejm&type=etoc&feed=rss",
+   "newestEntry": "2026-12-05",
+   "entries": 58
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "The Lancet – Online First",
+   "url": "https://www.thelancet.com/rssfeed/lancet_online.xml",
+   "newestEntry": "2026-12-07",
+   "entries": 67
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "The BMJ – Latest",
+   "url": "http://feeds.bmj.com/bmj/recent",
+   "newestEntry": "2026-11-24",
+   "entries": 6
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "JAMA – Current Issue",
+   "url": "https://jamanetwork.com/rss/site_3/67.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 44
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "Nature Medicine",
+   "url": "https://www.nature.com/nm.rss",
+   "newestEntry": "2026-12-09",
+   "entries": 8
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "Annals of Internal Medicine",
+   "url": "https://www.acpjournals.org/action/showFeed?type=etoc&feed=rss&jc=aim",
+   "newestEntry": "2026-12-08",
+   "entries": 138
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "Science Translational Medicine",
+   "url": "https://www.science.org/action/showFeed?type=etoc&feed=rss&jc=stm",
+   "newestEntry": "2026-12-02",
+   "entries": 7
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "STAT",
+   "url": "https://www.statnews.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "MedPage Today",
+   "url": "https://www.medpagetoday.com/rss/headlines.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "科学网·医药健康论文",
+   "url": "https://www.sciencenet.cn/xml/paper.aspx?di=1",
+   "newestEntry": "2026-12-07",
+   "entries": 20
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "China CDC Weekly（中国疾控中心周报）",
+   "url": "https://weekly.chinacdc.cn/rss/current.xml",
+   "newestEntry": "2026-12-04",
+   "entries": 4
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "医学前沿",
+   "title": "Morbidity and Mortality Weekly Report (MMWR)",
+   "url": "https://tools.cdc.gov/api/v2/resources/media/342778.rss",
+   "newestEntry": "2026-12-08",
+   "entries": 2361
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "BMJ Best Practice – Important Updates",
+   "url": "https://bestpractice.bmj.com/rss/important-updates?lang=en-gb",
+   "newestEntry": "2026-12-08",
+   "entries": 21
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "MHRA Drug Safety Update",
+   "url": "https://www.gov.uk/drug-safety-update.atom",
+   "newestEntry": "2026-12-07",
+   "entries": 50
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "European Medicines Agency – News",
+   "url": "https://www.ema.europa.eu/en/news.xml",
+   "newestEntry": "2026-12-07",
+   "entries": 8
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "疾病管制署·致醫界通函",
+   "url": "https://www.cdc.gov.tw/RSS/RssXml/khD5i5xbqmYc8zCDhJimNg?type=1",
+   "newestEntry": "2026-11-25",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "Drug and Therapeutics Bulletin",
+   "url": "https://dtb.bmj.com/rss/current.xml",
+   "newestEntry": "2026-11-26",
+   "entries": 4
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "Guidelines International Network (GIN)",
+   "url": "https://g-i-n.net/feed",
+   "newestEntry": "2026-12-07",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "Therapeutics Initiative (UBC)",
+   "url": "https://www.ti.ubc.ca/feed/",
+   "newestEntry": "2026-12-02",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "指南解读",
+   "title": "AAFP News",
+   "url": "https://www.aafp.org/rss/collection/news.rss.xml",
+   "newestEntry": "2026-12-03",
+   "entries": 100
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "NEJM Evidence",
+   "url": "https://www.nejm.org/action/showFeed?jc=evid&type=etoc&feed=rss",
+   "newestEntry": "2026-11-24",
+   "entries": 11
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "BMJ Evidence-Based Medicine",
+   "url": "https://ebm.bmj.com/rss/current.xml",
+   "newestEntry": "2026-11-24",
+   "entries": 9
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Cochrane News",
+   "url": "https://www.cochrane.org/about-us/news/all/rss",
+   "newestEntry": "2026-12-04",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Cochrane Evidence Synthesis and Methods",
+   "url": "https://onlinelibrary.wiley.com/feed/28329023/most-recent",
+   "newestEntry": "2026-12-08",
+   "entries": 2
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Journal of Evidence-Based Medicine",
+   "url": "https://onlinelibrary.wiley.com/feed/17565391/most-recent",
+   "newestEntry": "2026-11-30",
+   "entries": 62
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Clinical Trials (SAGE)",
+   "url": "https://journals.sagepub.com/action/showFeed?type=etoc&feed=rss&jc=ctja",
+   "newestEntry": "2026-11-02",
+   "entries": 13
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Statistics in Medicine",
+   "url": "https://onlinelibrary.wiley.com/feed/10970258/most-recent",
+   "newestEntry": "2026-12-07",
+   "entries": 18
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Statistical Thinking (Frank Harrell)",
+   "url": "https://www.fharrell.com/index.xml",
+   "newestEntry": "2026-11-13",
+   "entries": 78
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Retraction Watch",
+   "url": "https://retractionwatch.com/feed/",
+   "newestEntry": "2026-12-08",
+   "entries": 10
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "JAMA Network Open",
+   "url": "https://jamanetwork.com/rss/site_214/187.xml",
+   "newestEntry": "2026-12-08",
+   "entries": 60
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "PLOS Medicine",
+   "url": "https://journals.plos.org/plosmedicine/feed/atom",
+   "newestEntry": "2026-12-08",
+   "entries": 30
+  },
+  {
+   "siteId": "scholay-med",
+   "folder": "临床研究",
+   "title": "Nature – Clinical Trials Subject",
+   "url": "https://www.nature.com/subjects/clinical-trials.rss",
+   "newestEntry": "2026-12-09",
+   "entries": 30
+  }
+ ]
+}
