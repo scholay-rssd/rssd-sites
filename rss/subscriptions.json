@@ -3976,7 +3976,7 @@
           "refreshIntervalMin": 180,
           "autoTranslate": false,
           "openMode": null,
-          "archived": false,
+          "archived": true,
           "connectorId": null
         },
         {
@@ -7094,7 +7094,7 @@
           "refreshIntervalMin": null,
           "autoTranslate": false,
           "openMode": null,
-          "archived": false,
+          "archived": true,
           "connectorId": null
         },
         {
