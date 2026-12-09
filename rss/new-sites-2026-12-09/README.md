@@ -1,14 +1,14 @@
 # 六个站补参考源（2026-12-09）
 
 帮助中心、期刊指南、学者商学院、性格职场、全球研究生院、学者医学这六个站原来在订阅清单里没有空间。
-本轮给每站加一个空间，分组按各站的栏目，共 258 条订阅、25 个分组，写进 [`../subscriptions.json`](../subscriptions.json)。
+本轮给每站加一个空间，分组按各站的栏目，共 257 条订阅、25 个分组（核验时是 258 条，上传后删掉一条，见文末），写进 [`../subscriptions.json`](../subscriptions.json)。
 这批源会用在两处：各站的"延伸阅读"（只显示标题、来源和日期，见 rssd 的 `docs/source-digest.md`），
 以及对内的选题线索。
 
 | 站点 | siteId / spaceId | 订阅 | 分组 |
 | --- | --- | ---: | --- |
 | Scholay 帮助中心 | `scholay-help` | 41 | 文献检索与管理、写作与投稿、科研助手与绘图、方法图解、产品动态 |
-| 期刊指南 | `scholay-journal` | 44 | 期刊百科、投稿实务、征稿特刊、出版观察 |
+| 期刊指南 | `scholay-journal` | 43 | 期刊百科、投稿实务、征稿特刊、出版观察 |
 | 学者商学院 | `scholay-mba` | 43 | 院校项目、备考申请、管理研究、商科读博 |
 | 性格职场 | `mbti` | 44 | 人格图鉴、人格研究、学术人格、性格职场 |
 | 全球研究生院 | `scholay-univ` | 43 | 研究生院、科研实力、读研申请、学位认证 |
@@ -44,6 +44,10 @@ rssd 的 `tests/rss-sources.test.mjs` 已用这份清单跑过同步、导出、
 - ChaseDream 的两个论坛版块：用户帖子，标题质量没有保证。
 - 科学网博客·科研笔记：夹有不靠谱的帖子。
 - "Commission on Colleges and Universities"：自称认证机构，但没有说明受美国教育部或 CHEA 认可，不放进"学位认证"。
+
+## 上传后删掉的
+
+- Research Integrity and Peer Review（BMC，期刊指南·投稿实务）：核验时还能读到。当天上传到 Center 后，link.springer.com 对自动访问一律返回人机验证页，BMC 自己的地址也跳转过去，找不到别的可用地址。[`verification.json`](verification.json) 里保留了它当天的核验结果。
 
 ## 覆盖缺口
 
