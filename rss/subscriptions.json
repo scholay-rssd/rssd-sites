@@ -14178,20 +14178,6 @@
           "connectorId": null
         },
         {
-          "id": "feed-30f110ba276b54441e9acfe8",
-          "url": "https://link.springer.com/search.rss?facet-journal-id=41073",
-          "siteUrl": "https://researchintegrityjournal.biomedcentral.com/",
-          "title": "Research Integrity and Peer Review (BMC)",
-          "folderId": "folder-2",
-          "sourceType": "rss",
-          "customTitle": true,
-          "refreshIntervalMin": 180,
-          "autoTranslate": false,
-          "openMode": null,
-          "archived": false,
-          "connectorId": null
-        },
-        {
           "id": "feed-33f27b6e73feef86ab8688fe",
           "url": "https://blogs.rsc.org/sc/feed/",
           "siteUrl": "https://blogs.rsc.org/sc/",
