@@ -8,9 +8,9 @@
 | --- | --- | ---: | --- |
 | 今日学术 | `scholay-today` / `academic` | 6 | 学界犀闻、学者观察、学术日历、学术资源 |
 | 犀术 IME | `xsime` / `xsime` | 5 | 开发日志、输入方案 |
-| 小猪盖被 | `piggytuck` / `design` | 5 | 设计资讯、作品参考、精美图标、网页设计 |
+| 小朱盖被 | `piggytuck` / `design` | 5 | 设计资讯、作品参考、精美图标、网页设计 |
 | 学术海 | `personal` / `personal` | 6 | 产品随想、产品资讯、项目动态、学术札记 |
-| 小猪萌宠 | `pets` / `pets` | 6 | 宠物资讯、每日一猫、每日一狗、异宠大全 |
+| 小朱萌宠 | `pets` / `pets` | 6 | 宠物资讯、每日一猫、每日一狗、异宠大全 |
 | 犀术智法 | `legis` / `legis` | 6 | 法律前沿、法律案例、政策法规、知识产权 |
 | 研究方法 | `metho` / `metho` | 5 | 方法百科、统计之美、实验星球、方法前沿 |
 | 学术之门 | `enter` / `enter` | 6 | 课程资源、软件网站、学术检索 |
@@ -67,7 +67,7 @@ cargo run -p papr-core --example check_site_subscriptions > verification.json
 - 输入方案 · [雾凇拼音维护动态](https://github.com/iDvel/rime-ice/commits/main.atom)
 - 输入方案 · [薄荷输入法维护动态](https://github.com/Mintimate/oh-my-rime/commits/HEAD.atom)
 
-### 小猪盖被
+### 小朱盖被
 
 - 设计资讯 · [标志情报局](https://www.logonews.cn/feed)
 - 作品参考 · [Fonts In Use](https://fontsinuse.com/main.rss)
@@ -84,7 +84,7 @@ cargo run -p papr-core --example check_site_subscriptions > verification.json
 - 项目动态 · [犀术 IME 版本发布](https://github.com/scholay/rimes/releases.atom)
 - 学术札记 · [Posit 开源工具博客](https://quarto.org/docs/blog/index.xml)
 
-### 小猪萌宠
+### 小朱萌宠
 
 - 宠物资讯 · [GlobalPETS](https://globalpetindustry.com/feed/)
 - 宠物资讯 · [Companion Animal Psychology](https://www.companionanimalpsychology.com/feeds/posts/default)

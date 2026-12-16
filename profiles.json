@@ -289,7 +289,7 @@
   {
     "id": "piggytuck",
     "spaceId": "design",
-    "name": "小猪盖被",
+    "name": "小朱盖被",
     "domain": "视觉传达设计",
     "origin": "https://www.piggytuck.com",
     "description": "从小角色到视觉表达，记录作品背后的观察与设计。",
@@ -313,7 +313,7 @@
       "开放资源"
     ],
     "version": 1,
-    "author": "小猪盖被",
+    "author": "小朱盖被",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "portfolio",
@@ -592,7 +592,7 @@
   {
     "id": "pets",
     "spaceId": "pets",
-    "name": "小猪萌宠",
+    "name": "小朱萌宠",
     "domain": "萌宠与共同生活",
     "origin": "https://pet.piggytuck.com",
     "description": "观察小动物的日常，记录人与动物相处的小事。",
@@ -616,7 +616,7 @@
       "开放资源"
     ],
     "version": 1,
-    "author": "小猪盖被 · 萌宠",
+    "author": "小朱盖被 · 萌宠",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "encyclopedia",
@@ -1785,7 +1785,7 @@
   {
     "id": "mbti",
     "spaceId": "mbti",
-    "name": "性格职场",
+    "name": "犀术人格",
     "domain": "人格类型与学术生活",
     "origin": "https://mbti.scholay.com",
     "description": "认识类型，也认识自己",
@@ -1805,7 +1805,7 @@
       "资料汇编"
     ],
     "version": 1,
-    "author": "性格职场",
+    "author": "犀术人格",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "journal",
