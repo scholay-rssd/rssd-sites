@@ -421,7 +421,7 @@
   {
     "id": "personal",
     "spaceId": "personal",
-    "name": "学术海",
+    "name": "学术之海",
     "domain": "个人记录与产品实践",
     "origin": "https://pm.scholay.com",
     "description": "世界对智者太过挑剔，好奇的人需要朋友。",
@@ -445,7 +445,7 @@
       "开放资源"
     ],
     "version": 1,
-    "author": "学术海",
+    "author": "学术之海",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "personal",
