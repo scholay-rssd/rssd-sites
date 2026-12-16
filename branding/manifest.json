@@ -105,7 +105,7 @@
   },
   "scholay-help": {
     "file": "academic.png",
-    "label": "Scholay 帮助中心",
+    "label": "帮助中心",
     "version": "scholay-1",
     "icons": {
       "ico": "scholay-help.ico",
@@ -127,7 +127,7 @@
   },
   "scholay-mba": {
     "file": "academic.png",
-    "label": "学者商学院",
+    "label": "犀术商学",
     "version": "scholay-1",
     "icons": {
       "ico": "scholay-mba.ico",
@@ -149,7 +149,7 @@
   },
   "scholay-univ": {
     "file": "academic.png",
-    "label": "全球研究生院",
+    "label": "全球科研",
     "version": "scholay-1",
     "icons": {
       "ico": "scholay-univ.ico",
@@ -160,7 +160,7 @@
   },
   "scholay-med": {
     "file": "academic.png",
-    "label": "学者医学",
+    "label": "犀术医讯",
     "version": "scholay-1",
     "icons": {
       "ico": "scholay-med.ico",

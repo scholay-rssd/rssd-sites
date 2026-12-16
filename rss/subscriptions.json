@@ -13466,7 +13466,7 @@
     {
       "spaceId": "scholay-help",
       "siteId": "scholay-help",
-      "name": "Scholay 帮助中心",
+      "name": "帮助中心",
       "folders": [
         {
           "id": "folder-1",
@@ -14714,7 +14714,7 @@
     {
       "spaceId": "scholay-mba",
       "siteId": "scholay-mba",
-      "name": "学者商学院",
+      "name": "犀术商学",
       "folders": [
         {
           "id": "folder-1",
@@ -15349,7 +15349,7 @@
     {
       "spaceId": "scholay-med",
       "siteId": "scholay-med",
-      "name": "学者医学",
+      "name": "犀术医讯",
       "folders": [
         {
           "id": "folder-1",
@@ -15984,7 +15984,7 @@
     {
       "spaceId": "scholay-univ",
       "siteId": "scholay-univ",
-      "name": "全球研究生院",
+      "name": "全球科研",
       "folders": [
         {
           "id": "folder-1",
