@@ -214,6 +214,10 @@
     "services": {
       "guestbook": {
         "enabled": true
+      },
+      "account": {
+        "enabled": true,
+        "pool": "xishu"
       }
     },
     "aliases": [
