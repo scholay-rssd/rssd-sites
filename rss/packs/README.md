@@ -9,7 +9,7 @@
 | 今日学术 | `scholay-today` / `academic` | 6 | 学界犀闻、学者观察、学术日历、学术资源 |
 | 犀术 IME | `xsime` / `xsime` | 5 | 开发日志、输入方案 |
 | 小朱盖被 | `piggytuck` / `design` | 5 | 设计资讯、作品参考、精美图标、网页设计 |
-| 学术海 | `personal` / `personal` | 6 | 产品随想、产品资讯、项目动态、学术札记 |
+| 学术之海 | `personal` / `personal` | 6 | 产品随想、产品资讯、项目动态、学术札记 |
 | 小朱萌宠 | `pets` / `pets` | 6 | 宠物资讯、每日一猫、每日一狗、异宠大全 |
 | 犀术智法 | `legis` / `legis` | 6 | 法律前沿、法律案例、政策法规、知识产权 |
 | 研究方法 | `metho` / `metho` | 5 | 方法百科、统计之美、实验星球、方法前沿 |
@@ -75,7 +75,7 @@ cargo run -p papr-core --example check_site_subscriptions > verification.json
 - 精美图标 · [Lucide 图标](https://github.com/lucide-icons/lucide/releases.atom)
 - 网页设计 · [Smashing Magazine](https://www.smashingmagazine.com/feed/)
 
-### 学术海
+### 学术之海
 
 - 产品随想 · [Nielsen Norman Group](https://www.nngroup.com/feed/rss/)
 - 产品随想 · [Silicon Valley Product Group](https://www.svpg.com/feed/)
