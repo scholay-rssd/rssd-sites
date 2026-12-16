@@ -1350,7 +1350,7 @@
   {
     "id": "scholay-help",
     "spaceId": "scholay-help",
-    "name": "Scholay 帮助中心",
+    "name": "帮助中心",
     "domain": "Scholay 使用指南",
     "origin": "https://help.scholay.com",
     "description": "Scholay 的功能操作指南和研究任务演示。",
@@ -1370,7 +1370,7 @@
       "参考资料"
     ],
     "version": 1,
-    "author": "Scholay 帮助中心",
+    "author": "帮助中心",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "docs",
@@ -1658,7 +1658,7 @@
   {
     "id": "scholay-mba",
     "spaceId": "scholay-mba",
-    "name": "学者商学院",
+    "name": "犀术商学",
     "domain": "商学教育与管理研究",
     "origin": "https://mba.scholay.com",
     "description": "管理是实践，也是学问",
@@ -1678,7 +1678,7 @@
       "资料汇编"
     ],
     "version": 1,
-    "author": "学者商学院",
+    "author": "犀术商学",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "journal",
@@ -1916,7 +1916,7 @@
   {
     "id": "scholay-univ",
     "spaceId": "scholay-univ",
-    "name": "全球研究生院",
+    "name": "全球科研",
     "domain": "全球高校与研究生教育",
     "origin": "https://univ.scholay.com",
     "description": "读研之前，先看清一所学校",
@@ -1936,7 +1936,7 @@
       "资料汇编"
     ],
     "version": 1,
-    "author": "全球研究生院",
+    "author": "全球科研",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "journal",
@@ -2043,7 +2043,7 @@
   {
     "id": "scholay-med",
     "spaceId": "scholay-med",
-    "name": "学者医学",
+    "name": "犀术医讯",
     "domain": "医学科普与临床研究",
     "origin": "https://med.scholay.com",
     "description": "讲证据的医学",
@@ -2063,7 +2063,7 @@
       "资料汇编"
     ],
     "version": 1,
-    "author": "学者医学",
+    "author": "犀术医讯",
     "timezone": "Asia/Shanghai",
     "retainLocal": true,
     "themeId": "journal",
