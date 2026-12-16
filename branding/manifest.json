@@ -27,15 +27,15 @@
     "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
   },
   "personal": {
-    "file": "personal-bw-v8.webp",
+    "file": "personal-a1.webp",
     "label": "学术之海",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "personal-bw-v8.ico",
-      "png32": "personal-bw-v8-32.png",
-      "apple": "personal-bw-v8-180.png"
+      "ico": "personal-a1.ico",
+      "png32": "personal-a1-32.png",
+      "apple": "personal-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/personal.png); replaces the hexagram marks"
   },
   "pets": {
     "file": "pets-bw-v8.webp",
@@ -49,124 +49,124 @@
     "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
   },
   "legis": {
-    "file": "legis-bw-v8.webp",
+    "file": "legis-a1.webp",
     "label": "犀术智法",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "legis-bw-v8.ico",
-      "png32": "legis-bw-v8-32.png",
-      "apple": "legis-bw-v8-180.png"
+      "ico": "legis-a1.ico",
+      "png32": "legis-a1-32.png",
+      "apple": "legis-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/legis.png); replaces the hexagram marks"
   },
   "metho": {
-    "file": "metho-bw-v8.webp",
+    "file": "metho-a1.webp",
     "label": "研究方法",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "metho-bw-v8.ico",
-      "png32": "metho-bw-v8-32.png",
-      "apple": "metho-bw-v8-180.png"
+      "ico": "metho-a1.ico",
+      "png32": "metho-a1-32.png",
+      "apple": "metho-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/metho.png); replaces the hexagram marks"
   },
   "enter": {
-    "file": "enter-bw-v8.webp",
+    "file": "enter-a1.webp",
     "label": "学术之门",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "enter-bw-v8.ico",
-      "png32": "enter-bw-v8-32.png",
-      "apple": "enter-bw-v8-180.png"
+      "ico": "enter-a1.ico",
+      "png32": "enter-a1-32.png",
+      "apple": "enter-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/enter.png); replaces the hexagram marks"
   },
   "xsiching": {
-    "file": "xsiching-bw-v8.webp",
+    "file": "xsiching-a1.webp",
     "label": "犀术国学",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "xsiching-bw-v8.ico",
-      "png32": "xsiching-bw-v8-32.png",
-      "apple": "xsiching-bw-v8-180.png"
+      "ico": "xsiching-a1.ico",
+      "png32": "xsiching-a1-32.png",
+      "apple": "xsiching-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/xsiching.png); replaces the hexagram marks"
   },
   "study": {
-    "file": "study-bw-v8.webp",
+    "file": "study-a1.webp",
     "label": "智能学堂",
-    "version": "bw-v8-20261017",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "study-bw-v8.ico",
-      "png32": "study-bw-v8-32.png",
-      "apple": "study-bw-v8-180.png"
+      "ico": "study-a1.ico",
+      "png32": "study-a1-32.png",
+      "apple": "study-a1-180.png"
     },
-    "source": "Owner-approved monochrome icon board, 2026-10-17, version 8"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/study.png); replaces the hexagram marks"
   },
   "scholay-help": {
     "file": "academic.png",
     "label": "帮助中心",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "scholay-help.ico",
-      "png32": "scholay-help-32.png",
-      "apple": "scholay-help-180.png"
+      "ico": "scholay-help-a1.ico",
+      "png32": "scholay-help-a1-32.png",
+      "apple": "scholay-help-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/scholay-help.png); replaces the hexagram marks; the header keeps the Scholay mark from academic.png"
   },
   "scholay-journal": {
-    "file": "academic.png",
+    "file": "scholay-journal-a1.webp",
     "label": "期刊指南",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "scholay-journal.ico",
-      "png32": "scholay-journal-32.png",
-      "apple": "scholay-journal-180.png"
+      "ico": "scholay-journal-a1.ico",
+      "png32": "scholay-journal-a1-32.png",
+      "apple": "scholay-journal-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/scholay-journal.png); replaces the hexagram marks"
   },
   "scholay-mba": {
-    "file": "academic.png",
+    "file": "scholay-mba-a1.webp",
     "label": "犀术商学",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "scholay-mba.ico",
-      "png32": "scholay-mba-32.png",
-      "apple": "scholay-mba-180.png"
+      "ico": "scholay-mba-a1.ico",
+      "png32": "scholay-mba-a1-32.png",
+      "apple": "scholay-mba-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/scholay-mba.png); replaces the hexagram marks"
   },
   "mbti": {
-    "file": "academic.png",
+    "file": "mbti-a1.webp",
     "label": "犀术人格",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "mbti.ico",
-      "png32": "mbti-32.png",
-      "apple": "mbti-180.png"
+      "ico": "mbti-a1.ico",
+      "png32": "mbti-a1-32.png",
+      "apple": "mbti-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/mbti.png); replaces the hexagram marks"
   },
   "scholay-univ": {
-    "file": "academic.png",
+    "file": "scholay-univ-a1.webp",
     "label": "全球科研",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "scholay-univ.ico",
-      "png32": "scholay-univ-32.png",
-      "apple": "scholay-univ-180.png"
+      "ico": "scholay-univ-a1.ico",
+      "png32": "scholay-univ-a1-32.png",
+      "apple": "scholay-univ-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/scholay-univ.png); replaces the hexagram marks"
   },
   "scholay-med": {
-    "file": "academic.png",
+    "file": "scholay-med-a1.webp",
     "label": "犀术医讯",
-    "version": "scholay-1",
+    "version": "a1-20261217",
     "icons": {
-      "ico": "scholay-med.ico",
-      "png32": "scholay-med-32.png",
-      "apple": "scholay-med-180.png"
+      "ico": "scholay-med-a1.ico",
+      "png32": "scholay-med-a1-32.png",
+      "apple": "scholay-med-a1-180.png"
     },
-    "source": "Scholay brand mark from academic.png; placeholder until the site has its own artwork"
+    "source": "Owner-chosen set A, drawn with Grok image generation 2026-12-17 (source/a1/scholay-med.png); replaces the hexagram marks"
   }
 }
