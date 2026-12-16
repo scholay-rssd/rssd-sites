@@ -3605,7 +3605,7 @@
     {
       "spaceId": "design",
       "siteId": "piggytuck",
-      "name": "小猪盖被",
+      "name": "小朱盖被",
       "folders": [
         {
           "id": "folder-1",
@@ -8208,7 +8208,7 @@
     {
       "spaceId": "mbti",
       "siteId": "mbti",
-      "name": "性格职场",
+      "name": "犀术人格",
       "folders": [
         {
           "id": "folder-1",
@@ -11925,7 +11925,7 @@
     {
       "spaceId": "pets",
       "siteId": "pets",
-      "name": "小猪萌宠",
+      "name": "小朱萌宠",
       "folders": [
         {
           "id": "folder-1",

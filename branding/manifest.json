@@ -17,7 +17,7 @@
   },
   "piggytuck": {
     "file": "piggytuck-bw-v8.webp",
-    "label": "小猪盖被",
+    "label": "小朱盖被",
     "version": "bw-v8-20261017",
     "icons": {
       "ico": "piggytuck-bw-v8.ico",
@@ -39,7 +39,7 @@
   },
   "pets": {
     "file": "pets-bw-v8.webp",
-    "label": "小猪萌宠",
+    "label": "小朱萌宠",
     "version": "bw-v8-20261017",
     "icons": {
       "ico": "pets-bw-v8.ico",
@@ -138,7 +138,7 @@
   },
   "mbti": {
     "file": "academic.png",
-    "label": "性格职场",
+    "label": "犀术人格",
     "version": "scholay-1",
     "icons": {
       "ico": "mbti.ico",
