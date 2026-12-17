@@ -2,7 +2,12 @@
   "scholay-today": {
     "file": "academic.png",
     "label": "学术",
-    "source": "Root scholay-logo.png; existing Today website mark"
+    "source": "Root scholay-logo.png; existing Today website mark. Favicons and family icon: owner-chosen calendar (option 1), drawn with Grok image generation 2026-12-17 in the set A style (source/a1/scholay-today.png)",
+    "icons": {
+      "ico": "scholay-today-a1.ico",
+      "png32": "scholay-today-a1-32.png",
+      "apple": "scholay-today-a1-180.png"
+    }
   },
   "xsime": {
     "file": "xsime-bw-v8.webp",
