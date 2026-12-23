@@ -9,6 +9,7 @@ RSSD 十个示范站的公开配置：站点与工作空间 ID、栏目、导航
 - `profiles.json`：站点身份、公开地址、主题、导航与展示配置。
 - `organization/`：内容栏目、长期页面与归属配置。
 - `language/`：各站在其他语言页面上的站名、slogan、署名与栏目名（每站一个文件）。文章正文不在这里翻译。
+- `notice/`：站点的隐私说明（每站一个 Markdown 文件）。站点在 `profiles.json` 的 `services.account.notice` 里写上路径后，引擎把它原样放到那个地址，登录页的同意勾选框链接到它。范本见主仓的 `docs/privacy-notice-template.md`。
 - `branding/` 与 `rss/`：品牌素材及公开订阅来源。
 
 引擎通过鉴权的发布接收器取得内容。此仓库的历史文章种子为空，运营凭据和实际内容单独保存。
