@@ -11,7 +11,7 @@ English version below.
 ## 我们提供什么
 
 - **犀术 AI**：帮你润色、改写、作诗、回答问题。每个账号的次数有限，还剩多少在 App 的账号页看。
-- **会员**：由我们发放，不出售。会员的次数更多，还能在自己的设备之间传文字、同步设置。会员结束后，账号照常能用。
+- **会员**：可以购买，也可能由我们发放。会员的次数更多，还能在自己的设备之间传文字、同步设置。会员结束后，账号照常能用。
 
 ## 会员与退款
 
@@ -78,7 +78,7 @@ https://github.com/scholay-xsime/xsime , which these terms do not limit. What we
 ## What we provide
 
 - **XSIME AI** polishes and rewrites your text, writes poems and answers questions. Each account has a limited number of requests; the app's account page shows how many are left.
-- **Membership** is granted by us and is not for sale. Members have more requests, and can send text between their own devices and sync settings. When a membership ends, the account goes on working.
+- **Membership** can be bought, and may also be granted by us. Members have more requests, and can send text between their own devices and sync settings. When a membership ends, the account goes on working.
 
 ## Membership and refunds
 

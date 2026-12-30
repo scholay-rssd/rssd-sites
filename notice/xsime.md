@@ -57,6 +57,7 @@ xsime.com 的账号和犀术 AI 是我们替你托管的那一部分：登录就
 
 - 阿里云百炼：只在你使用犀术 AI 时，只交这次对话。
 - 邮件服务商：只在给你发验证码时，只交你的邮箱。
+- 支付服务商 Waffo：购买会员时的订单信息；使用官方犀术 AI 时用于内容安全检查的文字。
 - 司法或行政机关：依法要提供或报告时，按要求的范围提供。
 
 除此之外不交给任何人。
@@ -152,6 +153,7 @@ Deleted content stays in encrypted backups for up to 8 more weeks. For AI conver
 
 - Alibaba Cloud Model Studio: only when you use XSIME AI, and only that conversation.
 - Our email provider: only when we send you a verification code, and only your email address.
+- The payment provider Waffo: the order details when you buy a membership; the text checked for content safety when you use the official XSIME AI.
 - Judicial or administrative authorities: when the law requires us to provide or report something, and only what is required.
 
 No one else receives it.
