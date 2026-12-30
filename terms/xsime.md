@@ -2,7 +2,7 @@
 
 English version below.
 
-生效日期：2026-12-24　版本：1
+生效日期：2026-12-30　版本：2
 
 这份协议讲的是 xsime.com 的账号，和登录后能用的服务：犀术 AI、设备之间传文字、同步设置。登录或注册时打了勾，协议就生效。
 
@@ -11,7 +11,15 @@ English version below.
 ## 我们提供什么
 
 - **犀术 AI**：帮你润色、改写、作诗、回答问题。每个账号的次数有限，还剩多少在 App 的账号页看。
-- **会员**：由我们发放，不出售。会员的次数更多，还能在自己的设备之间传文字、同步设置。会员结束后，账号照常能用。
+- **会员**：可以购买，也可能由我们发放。会员的次数更多，还能在自己的设备之间传文字、同步设置。会员结束后，账号照常能用。
+
+## 会员与退款
+
+1. 会员是可选的官方云服务，不影响软件本身的功能。
+2. 网页购买由支付服务商 Waffo 作为销售方收款并开具凭证。
+3. 购买后 7 天内，没有明显使用的，可以发邮件申请全额退款；退款后对应的会员时间收回。
+4. 通过 App Store 订阅的，退款和取消按 Apple 的规定办理。
+5. 违反[《使用规范》](/acceptable-use/)被停用的账号，不退还剩余时间。
 
 ## 内容归谁
 
@@ -59,7 +67,7 @@ AI 的回答可能不准，也可能过时。看病、打官司、投资这类�
 
 # XSIME Terms of Service
 
-Effective date: 2026-12-24　Version: 1
+Effective date: 2026-12-30　Version: 2
 
 These terms cover an account on xsime.com and the services that need one: XSIME AI, text between your own devices, and settings sync.
 They apply once you tick the box when you sign in or register.
@@ -70,7 +78,15 @@ https://github.com/scholay-xsime/xsime , which these terms do not limit. What we
 ## What we provide
 
 - **XSIME AI** polishes and rewrites your text, writes poems and answers questions. Each account has a limited number of requests; the app's account page shows how many are left.
-- **Membership** is granted by us and is not for sale. Members have more requests, and can send text between their own devices and sync settings. When a membership ends, the account goes on working.
+- **Membership** can be bought, and may also be granted by us. Members have more requests, and can send text between their own devices and sync settings. When a membership ends, the account goes on working.
+
+## Membership and refunds
+
+1. Membership is an optional official cloud service. It does not affect what the software itself can do.
+2. For a purchase on the web, the payment provider Waffo is the seller: it takes the payment and issues the receipt.
+3. Within 7 days of a purchase, if the membership has not been noticeably used, you can write to us by email for a full refund; the membership time that came with it is then taken back.
+4. For a subscription through the App Store, refunds and cancellation follow Apple's rules.
+5. An account closed for breaking the [Acceptable Use Policy](/acceptable-use/) gets no refund for the time left.
 
 ## Whose text it is
 
