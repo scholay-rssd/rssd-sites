@@ -2,7 +2,7 @@
 
 English version below.
 
-生效日期：2026-12-24　版本：2
+生效日期：2026-12-30　版本：3
 
 犀术输入法是开源的。打字、选词、词库都在你的设备上完成，不联网也能用；代码在
 <https://github.com/scholay-xsime/xsime>，你可以自己编译和修改。那样用的时候，你输入的内容不经过我们。
@@ -34,6 +34,7 @@ xsime.com 的账号和犀术 AI 是我们替你托管的那一部分：登录就
 ## 关于犀术 AI
 
 - 你交给 AI 的内容要发给大模型才有回答。我们用的是阿里云百炼的通义千问大模型（备案号 ZheJiang-TongYiQianWen-20230901），对话会经过它。
+- 使用官方的犀术 AI 时，你发送的文字会先经过支付服务商 Waffo 的内容安全检查，检查通过后才会交给模型；对方声明不保存这些文字。使用自己的模型密钥时，没有这一步。
 - 我们会保存对话，只有运营者本人能看。
 - 对话默认会用来改进回答。不想这样，在账号页里关掉“帮助改进犀术 AI”就行，照样能用。
 - Mac 的意识流输入会自动发送你打的字，这些内容不保存，没通过审核的除外。
@@ -93,7 +94,7 @@ xsime.com 的账号和犀术 AI 是我们替你托管的那一部分：登录就
 
 # XSIME Privacy Notice
 
-Effective date: 2026-12-24　Version: 2
+Effective date: 2026-12-30　Version: 3
 
 XSIME is open source. Typing, candidates and dictionaries all work on your device, even offline. The code is at
 <https://github.com/scholay-xsime/xsime>, and you can build and change it yourself. Used that way, what you type never passes through us.
@@ -128,6 +129,7 @@ We do not ask for your real name, phone number or ID number. We show no ads, sel
 ## About XSIME AI
 
 - What you give the AI has to be sent to a large language model to get an answer. We use Alibaba Cloud Model Studio and its Qwen model (通义千问大模型, China filing no. ZheJiang-TongYiQianWen-20230901). Your conversations pass through it.
+- When you use the official XSIME AI, the text you send first goes through a content safety check by the payment provider Waffo, and is passed to the model only after it passes the check; Waffo states that it does not keep this text. When you use your own model key, this step does not happen.
 - We keep the conversations. Only the operator personally can read them.
 - By default, conversations are used to improve the answers. If you do not want that, turn off “Help improve XSIME AI” on the account page. XSIME AI works just the same.
 - On the Mac, Stream of Consciousness Input sends what you type automatically. We do not keep that content, except what does not pass review.
